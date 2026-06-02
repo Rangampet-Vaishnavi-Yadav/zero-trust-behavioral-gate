@@ -1,6 +1,6 @@
 # Zero-Trust Behavioral Security Gate
-A Python-based security system that uses **Behavioral Biometrics** to verify identity.
-AI-inspired behavioral biometric authentication system using typing cadence analysis.
+- **A Python-based security system that uses **Behavioral Biometrics** to verify identity.
+- **AI-inspired behavioral biometric authentication system using typing cadence analysis.
 
 ## 🚀 Overview
 Traditional passwords can be stolen, but typing patterns are unique. This project analyzes the "cadence" of a user's typing (time between keystrokes) to distinguish the actual owner from an intruder.
